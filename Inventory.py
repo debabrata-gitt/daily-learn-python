@@ -1,6 +1,6 @@
 inventory = {
-    "Laptop": 5,
-    "Mouse": 20,
+    "Laptop": 10,
+    "Mouse": 30,
     "Keyboard": 10
 }
 
