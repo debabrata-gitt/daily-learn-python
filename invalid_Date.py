@@ -1,4 +1,4 @@
-from datetime import datetime12
+from datetime import datetime
 
 try:
     date = input("Enter date (DD-MM-YYYY): ")
