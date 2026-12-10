@@ -7,7 +7,7 @@ class Factorypune(Factorymumbai):
     pass
 
 
-obj=Factorymumbai()
+obj1=Factorymumbai()
 
 
 obj2=Factorypune()
